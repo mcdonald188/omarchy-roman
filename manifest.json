@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "ewyn.roman",
+  "name": "Roman",
+  "version": "1.0.0",
+  "author": "Flow-State Technologies",
+  "license": "MIT",
+  "description": "25 curated deep-space wallpapers from the Nancy Grace Roman Space Telescope, with per-display rotation, source captions, and adjustable star twinkle.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Roman",
+    "description": "Frame, favorite and pin Roman wallpapers per display",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "crossfadeMs": 3200
+    },
+    "schema": [
+      {
+        "key": "crossfadeMs",
+        "type": "integer",
+        "label": "Crossfade duration (ms)",
+        "min": 200,
+        "max": 10000,
+        "defaultValue": 3200
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "colors": [
+    {
+      "color": "#9AE7FF",
+      "filename": "twinkle-9ae7ff.png",
+      "sha256": "c37c16e35261864f2428d3fc2eb02e68d81c1a67e5ecc7bd4843de1a30b143bb"
+    },
+    {
+      "color": "#C6E8FF",
+      "filename": "twinkle-c6e8ff.png",
+      "sha256": "5a7ecaf811e5690c6607bedafa0a6468816aa8512a7c980ff9a8dac664c4976c"
+    },
+    {
+      "color": "#D0D6FF",
+      "filename": "twinkle-d0d6ff.png",
+      "sha256": "6f5f724fd52f6ce6cbe9fbd62fc20cb115ea363f78a4729fd33088891f80a603"
+    },
+    {
+      "color": "#E3F7FF",
+      "filename": "twinkle-e3f7ff.png",
+      "sha256": "a1e95aa69bd3b8f0293aac1e82f701263ae845726cfa567473151b9f52ebd0fd"
+    },
+    {
+      "color": "#EFE7FF",
+      "filename": "twinkle-efe7ff.png",
+      "sha256": "3b3dd273c8c96d1ab3b0d9b2dc80ded8f4bf2efb2c66776c6f47ae9196418db5"
+    },
+    {
+      "color": "#FF7E5F",
+      "filename": "twinkle-ff7e5f.png",
+      "sha256": "d0f42cd8385ac39182d34114a21df9b3fa05970bf9c8853fdff57c29d4e5ab04"
+    },
+    {
+      "color": "#FF995F",
+      "filename": "twinkle-ff995f.png",
+      "sha256": "c27490f282b86470d01c615f0f66a84e51c8aa194eb35886e629a3663a61f5ab"
+    },
+    {
+      "color": "#FFAF92",
+      "filename": "twinkle-ffaf92.png",
+      "sha256": "586433f3f7a81b975d80907d92ba44af2443d73591c0e6f90b0fdce3a365233b"
+    },
+    {
+      "color": "#FFC178",
+      "filename": "twinkle-ffc178.png",
+      "sha256": "98b488ec51ad9135b3c50322943009ba5629c1f5552435d0cf75e4f4f7123032"
+    },
+    {
+      "color": "#FFC364",
+      "filename": "twinkle-ffc364.png",
+      "sha256": "ed05edb8a143c7cf849454be685ffeccd294200a39b5f24fdf7e93cff015a5d6"
+    },
+    {
+      "color": "#FFD5A2",
+      "filename": "twinkle-ffd5a2.png",
+      "sha256": "f66a9313fb37fb07394043f229d04041734ccefde7cbaf0b9799d98207882611"
+    },
+    {
+      "color": "#FFD8D7",
+      "filename": "twinkle-ffd8d7.png",
+      "sha256": "d7d3561f547c0f9694cd691299e4616b64a13c40296adf9aa3000a5058e9791c"
+    },
+    {
+      "color": "#FFD971",
+      "filename": "twinkle-ffd971.png",
+      "sha256": "ce532974dcf83989f65c899563f4230a728c81532ae19ad9f4edd0f20d69364d"
+    },
+    {
+      "color": "#FFDC8C",
+      "filename": "twinkle-ffdc8c.png",
+      "sha256": "3211ae29800ba4a52361063f0aa1f02a520d37f1c289d7c6e018947863a1ff4e"
+    },
+    {
+      "color": "#FFE2F3",
+      "filename": "twinkle-ffe2f3.png",
+      "sha256": "4e33f37a76a5353cab7623779e6da96c950af88bde7f01f075773bd98beec5da"
+    },
+    {
+      "color": "#FFEBBC",
+      "filename": "twinkle-ffebbc.png",
+      "sha256": "55d9b6f6b1bcbfe289c7ecf65d5a28143a72a4d1eac6f668cd19703163b9020c"
+    },
+    {
+      "color": "#FFEF98",
+      "filename": "twinkle-ffef98.png",
+      "sha256": "fdfb1c664a913b253098a44757114d3f75efa76ed6635360a77021a8b5583e5b"
+    },
+    {
+      "color": "#FFF37F",
+      "filename": "twinkle-fff37f.png",
+      "sha256": "9d872cbd1aeb17464d890776762405e37f67c6ea608069982f03f629acdbe6fe"
+    },
+    {
+      "color": "#FFF7E0",
+      "filename": "twinkle-fff7e0.png",
+      "sha256": "3b255f1b4fe0de8b602ad0fac1cfa4b8fe0fc422c2e1f4e8fbcd9ac49a4d50c1"
+    },
+    {
+      "color": "#FFFFFF",
+      "filename": "twinkle-ffffff.png",
+      "sha256": "d05492ab0983a96196c71c80e59e5c0415bb1a0705bcf53b6f6a40d98e58c98f"
+    }
+  ]
+}

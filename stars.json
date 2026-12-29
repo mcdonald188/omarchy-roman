@@ -1,0 +1,2534 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "normalized-image-space",
+  "reference_width_px": 3840,
+  "reference_height_px": 2160,
+  "notes": "Seven ordered primary stars and five independently curated ambient secondary stars per wallpaper; first seven retain exact approved gaze-tour geometry/roles. Per-star tint is a bounded palette representative of its measured visible halo color; no inferred scientific stellar temperature. Authentic source imagery unchanged.",
+  "images": [
+    {
+      "id": "carina-nebula-complex-00000-05453-39232",
+      "stars": [
+        {
+          "x": 0.287065,
+          "y": 0.301903,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.133159,
+          "y": 0.189199,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.155961,
+          "y": 0.626838,
+          "radius_px": 75,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.385206,
+          "y": 0.570801,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.603646,
+          "y": 0.763194,
+          "radius_px": 33,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.819003,
+          "y": 0.774579,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.757552,
+          "y": 0.309491,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.105859,
+          "y": 0.675134,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.201477,
+          "y": 0.703856,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.544792,
+          "y": 0.115741,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.98368,
+          "y": 0.386264,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.157552,
+          "y": 0.851852,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-07174-09903-41600",
+      "stars": [
+        {
+          "x": 0.4945,
+          "y": 0.887907,
+          "radius_px": 45,
+          "anchor": true,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.215104,
+          "y": 0.727083,
+          "radius_px": 35,
+          "anchor": true,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.216927,
+          "y": 0.452315,
+          "radius_px": 29,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.43099,
+          "y": 0.385185,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC178"
+        },
+        {
+          "x": 0.859896,
+          "y": 0.024537,
+          "radius_px": 30,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.922396,
+          "y": 0.575463,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.866276,
+          "y": 0.896759,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.059245,
+          "y": 0.623843,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD971"
+        },
+        {
+          "x": 0.127083,
+          "y": 0.834491,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.615625,
+          "y": 0.311574,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.350521,
+          "y": 0.032407,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.454167,
+          "y": 0.182407,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFAF92"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-23981-17776-15248",
+      "stars": [
+        {
+          "x": 0.534677,
+          "y": 0.55644,
+          "radius_px": 100,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.13731,
+          "y": 0.415616,
+          "radius_px": 36,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.371336,
+          "y": 0.070681,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.756596,
+          "y": 0.213301,
+          "radius_px": 42,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.961458,
+          "y": 0.405556,
+          "radius_px": 31,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.64632,
+          "y": 0.536986,
+          "radius_px": 36,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.445948,
+          "y": 0.789931,
+          "radius_px": 36,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.040365,
+          "y": 0.226389,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.318229,
+          "y": 0.487634,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.767708,
+          "y": 0.971329,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.771818,
+          "y": 0.314199,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.156945,
+          "y": 0.660958,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD971"
+        }
+      ]
+    },
+    {
+      "id": "fornax-a-05011-00000-23216",
+      "stars": [
+        {
+          "x": 0.933854,
+          "y": 0.06088,
+          "radius_px": 105,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.653125,
+          "y": 0.217593,
+          "radius_px": 42,
+          "anchor": false,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.134896,
+          "y": 0.208333,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.09375,
+          "y": 0.393981,
+          "radius_px": 46,
+          "anchor": true,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.14388,
+          "y": 0.937731,
+          "radius_px": 90,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.808984,
+          "y": 0.744907,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.877604,
+          "y": 0.47963,
+          "radius_px": 37,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.760938,
+          "y": 0.194213,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.7875,
+          "y": 0.369444,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.37474,
+          "y": 0.831019,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.151562,
+          "y": 0.76713,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.846875,
+          "y": 0.331481,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC178"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-12645-11341-17872",
+      "stars": [
+        {
+          "x": 0.138495,
+          "y": 0.667606,
+          "radius_px": 45,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.275391,
+          "y": 0.105463,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.889193,
+          "y": 0.108435,
+          "radius_px": 40,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.955508,
+          "y": 0.094528,
+          "radius_px": 53,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.95101,
+          "y": 0.700653,
+          "radius_px": 34,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.671771,
+          "y": 0.600556,
+          "radius_px": 33,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.395654,
+          "y": 0.688051,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.095589,
+          "y": 0.107407,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.042057,
+          "y": 0.310185,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.696224,
+          "y": 0.547222,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.668565,
+          "y": 0.832926,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.906641,
+          "y": 0.486806,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF37F"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-29556-04018-10608",
+      "stars": [
+        {
+          "x": 0.34601,
+          "y": 0.474037,
+          "radius_px": 120,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.364143,
+          "y": 0.798051,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.554135,
+          "y": 0.575782,
+          "radius_px": 95,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.626224,
+          "y": 0.801472,
+          "radius_px": 36,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.922125,
+          "y": 0.277282,
+          "radius_px": 45,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.442352,
+          "y": 0.45537,
+          "radius_px": 75,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.263073,
+          "y": 0.043949,
+          "radius_px": 39,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.133247,
+          "y": 0.132255,
+          "radius_px": 17,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.135503,
+          "y": 0.556329,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.182682,
+          "y": 0.957639,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.673828,
+          "y": 0.165509,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.856536,
+          "y": 0.507782,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD8D7"
+        }
+      ]
+    },
+    {
+      "id": "galactic-center-03450-11210-16240",
+      "stars": [
+        {
+          "x": 0.917875,
+          "y": 0.774116,
+          "radius_px": 36,
+          "anchor": true,
+          "ambient": false,
+          "color": "#9AE7FF"
+        },
+        {
+          "x": 0.714714,
+          "y": 0.848611,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.568979,
+          "y": 0.950056,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.072526,
+          "y": 0.708102,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.18993,
+          "y": 0.212347,
+          "radius_px": 24,
+          "anchor": true,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.344792,
+          "y": 0.368384,
+          "radius_px": 24,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.810331,
+          "y": 0.365431,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.069271,
+          "y": 0.094676,
+          "radius_px": 17,
+          "anchor": false,
+          "ambient": true,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.389323,
+          "y": 0.203241,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.539062,
+          "y": 0.521759,
+          "radius_px": 16,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.885417,
+          "y": 0.868981,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.028125,
+          "y": 0.208796,
+          "radius_px": 16,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-02180-15049-14160",
+      "stars": [
+        {
+          "x": 0.278513,
+          "y": 0.533366,
+          "radius_px": 100,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.139505,
+          "y": 0.665991,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.104969,
+          "y": 0.302296,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.402497,
+          "y": 0.051491,
+          "radius_px": 33,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.912089,
+          "y": 0.377042,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.920443,
+          "y": 0.787731,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.404503,
+          "y": 0.745866,
+          "radius_px": 51,
+          "anchor": false,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.182047,
+          "y": 0.373046,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.570076,
+          "y": 0.526713,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.629427,
+          "y": 0.75162,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF37F"
+        },
+        {
+          "x": 0.040909,
+          "y": 0.541245,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.789062,
+          "y": 0.671389,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "abell-3128-05727-08435-08576",
+      "stars": [
+        {
+          "x": 0.42468,
+          "y": 0.824639,
+          "radius_px": 155,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.510156,
+          "y": 0.418981,
+          "radius_px": 37,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.939063,
+          "y": 0.676157,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.72218,
+          "y": 0.118056,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.197266,
+          "y": 0.049537,
+          "radius_px": 37,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.088628,
+          "y": 0.131792,
+          "radius_px": 38,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.165234,
+          "y": 0.758333,
+          "radius_px": 42,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.222917,
+          "y": 0.188889,
+          "radius_px": 29,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.49375,
+          "y": 0.093056,
+          "radius_px": 28,
+          "anchor": false,
+          "ambient": true,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.433073,
+          "y": 0.466667,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.738932,
+          "y": 0.920833,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.851953,
+          "y": 0.930556,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFE2F3"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-21016-14111-08496",
+      "stars": [
+        {
+          "x": 0.922266,
+          "y": 0.444444,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFD971"
+        },
+        {
+          "x": 0.695833,
+          "y": 0.747685,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.428339,
+          "y": 0.683977,
+          "radius_px": 50,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF37F"
+        },
+        {
+          "x": 0.315625,
+          "y": 0.914815,
+          "radius_px": 28,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.100359,
+          "y": 0.389097,
+          "radius_px": 57,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.479385,
+          "y": 0.572708,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.624102,
+          "y": 0.228981,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.224029,
+          "y": 0.158181,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.24794,
+          "y": 0.521597,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.942318,
+          "y": 0.922685,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.421875,
+          "y": 0.084491,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF37F"
+        },
+        {
+          "x": 0.061687,
+          "y": 0.947847,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-18652-25115-24384",
+      "stars": [
+        {
+          "x": 0.372849,
+          "y": 0.405676,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.83776,
+          "y": 0.474537,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FF995F"
+        },
+        {
+          "x": 0.860938,
+          "y": 0.921065,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.598865,
+          "y": 0.737542,
+          "radius_px": 36,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.349763,
+          "y": 0.721171,
+          "radius_px": 47,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.071224,
+          "y": 0.802083,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.170964,
+          "y": 0.149306,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.375911,
+          "y": 0.23125,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.35968,
+          "y": 0.341588,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.139063,
+          "y": 0.583333,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.501693,
+          "y": 0.659722,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.814063,
+          "y": 0.693056,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FF7E5F"
+        }
+      ]
+    },
+    {
+      "id": "large-magellanic-cloud-27117-16393-10832",
+      "stars": [
+        {
+          "x": 0.321346,
+          "y": 0.781551,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.366797,
+          "y": 0.657407,
+          "radius_px": 40,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.535156,
+          "y": 0.903935,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC178"
+        },
+        {
+          "x": 0.833073,
+          "y": 0.530324,
+          "radius_px": 29,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.703516,
+          "y": 0.308333,
+          "radius_px": 30,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC178"
+        },
+        {
+          "x": 0.387109,
+          "y": 0.147222,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.037971,
+          "y": 0.559523,
+          "radius_px": 27,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.188672,
+          "y": 0.140046,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.233073,
+          "y": 0.034259,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.807813,
+          "y": 0.808333,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.536003,
+          "y": 0.255093,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.701477,
+          "y": 0.75494,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEF98"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-00436-00109-19616",
+      "stars": [
+        {
+          "x": 0.931292,
+          "y": 0.233486,
+          "radius_px": 70,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.736414,
+          "y": 0.128625,
+          "radius_px": 50,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.645281,
+          "y": 0.423051,
+          "radius_px": 38,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.401813,
+          "y": 0.170148,
+          "radius_px": 33,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.06118,
+          "y": 0.400991,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.401406,
+          "y": 0.856977,
+          "radius_px": 36,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.847841,
+          "y": 0.738491,
+          "radius_px": 36,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.233464,
+          "y": 0.096065,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.364255,
+          "y": 0.455287,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.94375,
+          "y": 0.590509,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.078125,
+          "y": 0.912153,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.519185,
+          "y": 0.063773,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-22669-19576-10032",
+      "stars": [
+        {
+          "x": 0.336273,
+          "y": 0.759917,
+          "radius_px": 70,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.22793,
+          "y": 0.68287,
+          "radius_px": 50,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.223937,
+          "y": 0.117806,
+          "radius_px": 50,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.818359,
+          "y": 0.123542,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.97368,
+          "y": 0.686477,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.891125,
+          "y": 0.63337,
+          "radius_px": 45,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.293961,
+          "y": 0.722236,
+          "radius_px": 31,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.286068,
+          "y": 0.316898,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.685367,
+          "y": 0.224449,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.825375,
+          "y": 0.237759,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.69938,
+          "y": 0.936468,
+          "radius_px": 27,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.024375,
+          "y": 0.803889,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-23981-08681-09360",
+      "stars": [
+        {
+          "x": 0.613526,
+          "y": 0.685769,
+          "radius_px": 95,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.524195,
+          "y": 0.707222,
+          "radius_px": 60,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.31849,
+          "y": 0.237963,
+          "radius_px": 27,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.193229,
+          "y": 0.549074,
+          "radius_px": 33,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.487016,
+          "y": 0.712421,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.748456,
+          "y": 0.360824,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.771263,
+          "y": 0.620954,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.058724,
+          "y": 0.789769,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.311411,
+          "y": 0.45813,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.65737,
+          "y": 0.742181,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.88456,
+          "y": 0.705389,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.600492,
+          "y": 0.843671,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        }
+      ]
+    },
+    {
+      "id": "abell-3128-12090-00637-06032",
+      "stars": [
+        {
+          "x": 0.726021,
+          "y": 0.341931,
+          "radius_px": 125,
+          "anchor": true,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.345052,
+          "y": 0.371991,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.029297,
+          "y": 0.090741,
+          "radius_px": 42,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.088411,
+          "y": 0.353704,
+          "radius_px": 50,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.287891,
+          "y": 0.792361,
+          "radius_px": 60,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.563203,
+          "y": 0.735556,
+          "radius_px": 53,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.821615,
+          "y": 0.91875,
+          "radius_px": 46,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.053906,
+          "y": 0.231713,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.966276,
+          "y": 0.45463,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.702865,
+          "y": 0.648843,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.245833,
+          "y": 0.895602,
+          "radius_px": 27,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.347526,
+          "y": 0.934259,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "galactic-center-09703-08048-06752",
+      "stars": [
+        {
+          "x": 0.371057,
+          "y": 0.408236,
+          "radius_px": 38,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.605729,
+          "y": 0.528009,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.96044,
+          "y": 0.101134,
+          "radius_px": 33,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.763727,
+          "y": 0.758861,
+          "radius_px": 29,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.352482,
+          "y": 0.965218,
+          "radius_px": 27,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.195865,
+          "y": 0.677259,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.042318,
+          "y": 0.49838,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.176693,
+          "y": 0.107407,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.416406,
+          "y": 0.471528,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.910937,
+          "y": 0.128296,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.887044,
+          "y": 0.358333,
+          "radius_px": 18,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.561922,
+          "y": 0.882509,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula-complex-01744-06979-17872",
+      "stars": [
+        {
+          "x": 0.532833,
+          "y": 0.513722,
+          "radius_px": 145,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.247091,
+          "y": 0.453782,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.194885,
+          "y": 0.263847,
+          "radius_px": 31,
+          "anchor": false,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.367534,
+          "y": 0.257292,
+          "radius_px": 45,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.857052,
+          "y": 0.127171,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.885385,
+          "y": 0.539407,
+          "radius_px": 39,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.652188,
+          "y": 0.743981,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.204557,
+          "y": 0.478009,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.438057,
+          "y": 0.627403,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.61606,
+          "y": 0.438375,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.343323,
+          "y": 0.843477,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.817578,
+          "y": 0.210648,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-05739-33296-24384",
+      "stars": [
+        {
+          "x": 0.487448,
+          "y": 0.318847,
+          "radius_px": 110,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.048078,
+          "y": 0.296032,
+          "radius_px": 38,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.082911,
+          "y": 0.910472,
+          "radius_px": 38,
+          "anchor": false,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.423438,
+          "y": 0.566204,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC178"
+        },
+        {
+          "x": 0.53876,
+          "y": 0.628431,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.91849,
+          "y": 0.401389,
+          "radius_px": 80,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.879271,
+          "y": 0.124815,
+          "radius_px": 45,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.20599,
+          "y": 0.259722,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.321557,
+          "y": 0.433074,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.600911,
+          "y": 0.205787,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.570964,
+          "y": 0.761343,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.189714,
+          "y": 0.722685,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC364"
+        }
+      ]
+    },
+    {
+      "id": "large-magellanic-cloud-14630-14880-09584",
+      "stars": [
+        {
+          "x": 0.304794,
+          "y": 0.545426,
+          "radius_px": 50,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.335099,
+          "y": 0.530051,
+          "radius_px": 40,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.656164,
+          "y": 0.491356,
+          "radius_px": 29,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD971"
+        },
+        {
+          "x": 0.80638,
+          "y": 0.421296,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.504224,
+          "y": 0.840481,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.200109,
+          "y": 0.58538,
+          "radius_px": 33,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.152474,
+          "y": 0.170602,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.061198,
+          "y": 0.737037,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.335503,
+          "y": 0.17994,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.673047,
+          "y": 0.741435,
+          "radius_px": 21,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.896094,
+          "y": 0.555093,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC178"
+        },
+        {
+          "x": 0.551042,
+          "y": 0.086806,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFDC8C"
+        }
+      ]
+    },
+    {
+      "id": "fornax-a-18612-05809-05248",
+      "stars": [
+        {
+          "x": 0.537344,
+          "y": 0.758704,
+          "radius_px": 70,
+          "anchor": true,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.119836,
+          "y": 0.799616,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.101302,
+          "y": 0.273611,
+          "radius_px": 28,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.274023,
+          "y": 0.430556,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.629948,
+          "y": 0.189815,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFD5A2"
+        },
+        {
+          "x": 0.7,
+          "y": 0.169444,
+          "radius_px": 39,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.765625,
+          "y": 0.896296,
+          "radius_px": 37,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.554167,
+          "y": 0.253704,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.522917,
+          "y": 0.387037,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD971"
+        },
+        {
+          "x": 0.455729,
+          "y": 0.685417,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD971"
+        },
+        {
+          "x": 0.299133,
+          "y": 0.786727,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.970833,
+          "y": 0.957176,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC178"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-24104-12342-09744",
+      "stars": [
+        {
+          "x": 0.891359,
+          "y": 0.886292,
+          "radius_px": 95,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.900099,
+          "y": 0.627315,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF37F"
+        },
+        {
+          "x": 0.843047,
+          "y": 0.343486,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.191807,
+          "y": 0.063495,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.110214,
+          "y": 0.627574,
+          "radius_px": 40,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFEF98"
+        },
+        {
+          "x": 0.292839,
+          "y": 0.423148,
+          "radius_px": 65,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.580557,
+          "y": 0.355741,
+          "radius_px": 50,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.320393,
+          "y": 0.296796,
+          "radius_px": 28,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.426917,
+          "y": 0.305347,
+          "radius_px": 26,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.395445,
+          "y": 0.853981,
+          "radius_px": 28,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.521839,
+          "y": 0.652894,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.656607,
+          "y": 0.76825,
+          "radius_px": 29,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "abell-3128-11613-04615-10336",
+      "stars": [
+        {
+          "x": 0.932656,
+          "y": 0.800648,
+          "radius_px": 115,
+          "anchor": true,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.331938,
+          "y": 0.763171,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.165495,
+          "y": 0.625926,
+          "radius_px": 35,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.029701,
+          "y": 0.755069,
+          "radius_px": 55,
+          "anchor": true,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.071354,
+          "y": 0.4125,
+          "radius_px": 34,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.072917,
+          "y": 0.028704,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#EFE7FF"
+        },
+        {
+          "x": 0.749089,
+          "y": 0.351389,
+          "radius_px": 47,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.116016,
+          "y": 0.648148,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.267969,
+          "y": 0.441204,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC178"
+        },
+        {
+          "x": 0.473698,
+          "y": 0.519907,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFE2F3"
+        },
+        {
+          "x": 0.667578,
+          "y": 0.321759,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD8D7"
+        },
+        {
+          "x": 0.713542,
+          "y": 0.806019,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFE2F3"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula-32138-26981-18352",
+      "stars": [
+        {
+          "x": 0.603417,
+          "y": 0.378759,
+          "radius_px": 50,
+          "anchor": true,
+          "ambient": false,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.794049,
+          "y": 0.259935,
+          "radius_px": 38,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.935826,
+          "y": 0.962565,
+          "radius_px": 41,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.346745,
+          "y": 0.740278,
+          "radius_px": 37,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FF7E5F"
+        },
+        {
+          "x": 0.060948,
+          "y": 0.798968,
+          "radius_px": 47,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.158542,
+          "y": 0.074537,
+          "radius_px": 32,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.378385,
+          "y": 0.45,
+          "radius_px": 39,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FF995F"
+        },
+        {
+          "x": 0.041016,
+          "y": 0.216435,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.152604,
+          "y": 0.668634,
+          "radius_px": 25,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.494531,
+          "y": 0.642593,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFC364"
+        },
+        {
+          "x": 0.759086,
+          "y": 0.174741,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.766016,
+          "y": 0.703009,
+          "radius_px": 24,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFD5A2"
+        }
+      ]
+    },
+    {
+      "id": "galactic-center-15094-14875-06608",
+      "stars": [
+        {
+          "x": 0.494169,
+          "y": 0.916718,
+          "radius_px": 85,
+          "anchor": true,
+          "ambient": false,
+          "color": "#C6E8FF"
+        },
+        {
+          "x": 0.597917,
+          "y": 0.687963,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFDC8C"
+        },
+        {
+          "x": 0.391466,
+          "y": 0.428282,
+          "radius_px": 24,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.142448,
+          "y": 0.128704,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": false,
+          "color": "#D0D6FF"
+        },
+        {
+          "x": 0.287891,
+          "y": 0.266435,
+          "radius_px": 25,
+          "anchor": true,
+          "ambient": false,
+          "color": "#FFEBBC"
+        },
+        {
+          "x": 0.850846,
+          "y": 0.06219,
+          "radius_px": 27,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "x": 0.923438,
+          "y": 0.791111,
+          "radius_px": 23,
+          "anchor": false,
+          "ambient": false,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.21007,
+          "y": 0.347069,
+          "radius_px": 17,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.047786,
+          "y": 0.590046,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.374219,
+          "y": 0.751005,
+          "radius_px": 19,
+          "anchor": false,
+          "ambient": true,
+          "color": "#E3F7FF"
+        },
+        {
+          "x": 0.541492,
+          "y": 0.264505,
+          "radius_px": 20,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFF7E0"
+        },
+        {
+          "x": 0.893945,
+          "y": 0.479051,
+          "radius_px": 22,
+          "anchor": false,
+          "ambient": true,
+          "color": "#FFFFFF"
+        }
+      ]
+    }
+  ]
+}

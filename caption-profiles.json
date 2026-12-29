@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "images": [
+    {
+      "id": "carina-nebula-complex-00000-05453-39232",
+      "profile": "medium"
+    },
+    {
+      "id": "orion-nebula-07174-09903-41600",
+      "profile": "light"
+    },
+    {
+      "id": "carina-nebula-complex-23981-17776-15248",
+      "profile": "medium"
+    },
+    {
+      "id": "fornax-a-05011-00000-23216",
+      "profile": "strong"
+    },
+    {
+      "id": "carina-nebula-complex-12645-11341-17872",
+      "profile": "strong"
+    },
+    {
+      "id": "orion-nebula-29556-04018-10608",
+      "profile": "light"
+    },
+    {
+      "id": "galactic-center-03450-11210-16240",
+      "profile": "strong"
+    },
+    {
+      "id": "carina-nebula-complex-02180-15049-14160",
+      "profile": "strong"
+    },
+    {
+      "id": "abell-3128-05727-08435-08576",
+      "profile": "light"
+    },
+    {
+      "id": "carina-nebula-complex-21016-14111-08496",
+      "profile": "strong"
+    },
+    {
+      "id": "orion-nebula-18652-25115-24384",
+      "profile": "medium"
+    },
+    {
+      "id": "large-magellanic-cloud-27117-16393-10832",
+      "profile": "strong"
+    },
+    {
+      "id": "carina-nebula-complex-00436-00109-19616",
+      "profile": "strong"
+    },
+    {
+      "id": "orion-nebula-22669-19576-10032",
+      "profile": "strong"
+    },
+    {
+      "id": "carina-nebula-complex-23981-08681-09360",
+      "profile": "medium"
+    },
+    {
+      "id": "abell-3128-12090-00637-06032",
+      "profile": "strong"
+    },
+    {
+      "id": "galactic-center-09703-08048-06752",
+      "profile": "strong"
+    },
+    {
+      "id": "carina-nebula-complex-01744-06979-17872",
+      "profile": "medium"
+    },
+    {
+      "id": "orion-nebula-05739-33296-24384",
+      "profile": "medium"
+    },
+    {
+      "id": "large-magellanic-cloud-14630-14880-09584",
+      "profile": "strong"
+    },
+    {
+      "id": "fornax-a-18612-05809-05248",
+      "profile": "light"
+    },
+    {
+      "id": "orion-nebula-24104-12342-09744",
+      "profile": "medium"
+    },
+    {
+      "id": "abell-3128-11613-04615-10336",
+      "profile": "light"
+    },
+    {
+      "id": "orion-nebula-32138-26981-18352",
+      "profile": "medium"
+    },
+    {
+      "id": "galactic-center-15094-14875-06608",
+      "profile": "strong"
+    }
+  ]
+}
