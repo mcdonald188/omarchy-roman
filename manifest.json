@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "Flow-State Technologies",
   "license": "MIT",
-  "description": "25 curated deep-space wallpapers from the Nancy Grace Roman Space Telescope, with per-display rotation, source captions, and adjustable star twinkle.",
+  "description": "Bring the cosmos to life on Omarchy: 25 hand-curated 4K views from the Nancy Grace Roman Space Telescope, with color-matched twinkling stars and cinematic per-monitor transitions.",
   "kinds": [
     "service",
     "bar-widget"

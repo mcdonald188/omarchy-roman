@@ -1,6 +1,16 @@
 # Roman
 
-Roman 1.0.0 (`ewyn.roman`) is an independent Flow-State Technologies wallpaper plugin for the Omarchy shell. It uses a manually curated local collection about the Nancy Grace Roman Space Telescope. It has no NASA or STScI affiliation or endorsement. The initial collection consists exclusively of real Roman Wide Field Instrument imagery. Crop titles are descriptive compositions, not claims of new astronomical identifications.
+**A living window into the cosmos.**
+
+Bring the beauty of the Nancy Grace Roman Space Telescope to your Omarchy desktop with 25 hand-curated 4K deep-space wallpapers. Watch color-matched stars gently sparkle across real photographs, discover what is orbiting each display, and let nebulae and galaxies drift into view with smooth, cinematic transitions.
+
+- **Made to explore:** 25 distinct compositions from real Roman imagery, each with its own subtle glow, title, and a link to the original scientific source.
+- **Find your atmosphere:** dial Twinkle, Pace and Bloom to your taste, shuffle the controls for a new variation, or turn the animation off entirely.
+- **Every display, its own view:** independent rotation, Fit/Fill framing, favorites and pinned images. Everything is bundled locally, so Roman works offline after installation.
+
+![Roman on the Omarchy desktop](preview.png)
+
+Roman 1.0.0 (`ewyn.roman`) is an independent Flow-State Technologies wallpaper plugin for the Omarchy shell, built on the MIT-licensed Hubble framework. It has no NASA or STScI affiliation or endorsement. The initial collection consists exclusively of real Roman Wide Field Instrument imagery. The twinkle is an artistic enhancement, not observed stellar variability. Crop titles are descriptive compositions, not claims of new astronomical identifications.
 
 ## Controls
 
@@ -12,7 +22,17 @@ Click the bar icon for the display panel. Right-click or press **T** in the pane
 
 ## Local review and installation
 
-Requires Omarchy with Quickshell, Qt WebP support and Python 3 with its standard library. Review the code, catalog, media and usage terms **before installing or enabling**. Plugins run inside the shell. From the checkout, run these offline checks. Node is optional for the JavaScript tests.
+Requires Omarchy with Quickshell, Qt WebP support and Python 3 with its standard library. Review the code, catalog, media and usage terms **before installing or enabling**. Plugins run inside the shell.
+
+To install from the reviewed GitHub repository:
+
+```sh
+omarchy plugin add https://github.com/mcdonald188/omarchy-roman.git --enable
+```
+
+Then click Roman’s icon in the bar to explore the collection. No separate model, image download or account is needed.
+
+From the checkout, run these offline checks. Node is optional for the JavaScript tests.
 
 ```sh
 omarchy-plugin-validate .
