@@ -1,7 +1,9 @@
 import importlib.util
 import json
+import os
 from pathlib import Path
 import subprocess
+import tempfile
 import unittest
 from unittest.mock import Mock
 
@@ -24,7 +26,7 @@ class Redraw(unittest.TestCase):
         for n in (0, 1, 2):
             runner = Mock(return_value=mode(n))
             self.assertEqual(roman.redraw(["redraw-read"], runner), {"status": "ok", "mode": n})
-            runner.assert_called_once_with(READ, stdin=subprocess.DEVNULL, capture_output=True, timeout=1)
+            runner.assert_called_once_with(READ)
 
     def test_invalid(self):
         runner = Mock()
@@ -74,3 +76,48 @@ class Redraw(unittest.TestCase):
             self.assertEqual(roman.redraw(["redraw-switch", "1", "0"], runner),
                              {"status": "error", "mode": actual})
             self.assertEqual(runner.call_args.args, (READ,))
+
+
+class RedrawCLI(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        fake = self.root / "hyprctl"
+        fake.write_bytes(Path(__file__).with_name("fake_hyprctl.py").read_bytes())
+        fake.chmod(0o700)
+        # Exercise the isolated CLI with only the fixed executable path replaced.
+        self.helper = self.root / "roman.py"
+        source = Path(roman.__file__).read_text()
+        source = source.replace(json.dumps(READ[0]), repr(str(fake)))
+        self.assertNotIn(READ[0], source)
+        self.helper.write_text(source)
+
+    def invoke(self, case, action, expected):
+        log = self.root / "calls"
+        log.write_text("")
+        result = subprocess.run(["/usr/bin/python3", "-I", self.helper, *action],
+                                cwd=self.root, env={"CASE": case}, timeout=5,
+                                stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        self.assertEqual(result.returncode, int(expected is None), result.stderr)
+        self.assertEqual(json.loads(result.stdout),
+                         {"status": "error" if expected is None else "ok", "mode": expected})
+        return [json.loads(line) for line in log.read_text().splitlines()]
+
+    def test_invalid_pre_read_never_sets(self):
+        for case in ("stdout", "stderr", "both", "over", "partial", "warning", "nonzero",
+                     "pending", "closed"):
+            with self.subTest(case=case):
+                calls = self.invoke(case, ["redraw-switch", "1", "0"], None)
+                self.assertEqual(calls, [list(READ[1:])])
+                self.assertFalse((self.root / (case + ".drained")).exists())
+                if case in ("pending", "closed"):
+                    with self.assertRaises(ProcessLookupError):
+                        os.kill(int((self.root / "pid").read_text()), 0)
+
+    def test_limit_switch_and_restore(self):
+        read = list(READ[1:])
+        self.assertEqual(self.invoke("limit", ["redraw-read"], 1), [read])
+        for before, after in ((1, 0), (0, 1)):
+            calls = self.invoke("normal", ["redraw-switch", str(before), str(after)], after)
+            self.assertEqual(calls, [read, list(roman.REDRAW_SET[after][1:]), read])

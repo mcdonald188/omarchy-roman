@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import re
 import secrets
+import selectors
 import stat
 import subprocess
 import sys
@@ -447,6 +448,7 @@ def state_io(payload=None):
                 os.unlink(name, dir_fd=folder)
 
 
+REDRAW_LIMIT = 4096
 REDRAW_READ = ("/usr/bin/hyprctl", "-j", "getoption", "debug:damage_tracking")
 REDRAW_SET = (
     ("/usr/bin/hyprctl", "eval", "hl.config({ debug = { damage_tracking = 0 } })"),
@@ -455,10 +457,45 @@ REDRAW_SET = (
 )
 
 
+def run_redraw(argv):
+    deadline = time.monotonic() + 1
+    output = bytearray()
+    with selectors.DefaultSelector() as pipes, subprocess.Popen(
+        argv, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE, bufsize=0
+    ) as child:
+        try:
+            for stream in (child.stdout, child.stderr):
+                os.set_blocking(stream.fileno(), False)
+                pipes.register(stream, selectors.EVENT_READ)
+            while pipes.get_map():
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    return None
+                for key, _ in pipes.select(remaining):
+                    # Probe one byte past the budget to distinguish exact fit from overflow.
+                    budget = REDRAW_LIMIT - len(output) if key.fileobj is child.stdout else 0
+                    chunk = key.fileobj.read(min(1024, budget + 1))
+                    if chunk is None:  # Nonblocking raw pipe would block.
+                        continue
+                    if len(chunk) > budget:
+                        return None
+                    if chunk:
+                        output.extend(chunk)
+                    else:
+                        pipes.unregister(key.fileobj)
+            # EOF on both pipes does not guarantee the process has exited.
+            code = child.wait(timeout=deadline - time.monotonic())
+            if time.monotonic() <= deadline:
+                return subprocess.CompletedProcess(argv, code, bytes(output), b"")
+        finally:
+            if child.returncode is None:
+                child.kill()  # Popen's context manager closes the pipes and reaps the child.
+
+
 def redraw_command(argv, runner):
     try:
-        result = runner(argv, stdin=subprocess.DEVNULL, capture_output=True, timeout=1)
-        if result.returncode == 0 and not result.stderr and len(result.stdout) <= 4096:
+        result = runner(argv)
+        if result and result.returncode == 0 and not result.stderr and len(result.stdout) <= REDRAW_LIMIT:
             return result.stdout
     except (OSError, subprocess.TimeoutExpired):
         pass
@@ -469,7 +506,7 @@ def redraw_mode(runner):
     raw = redraw_command(REDRAW_READ, runner)
     if raw:
         try:
-            data = parse(raw, 4096)
+            data = parse(raw, REDRAW_LIMIT)
             require(data.keys() == {"option", "int", "set"})
             require(data["option"] == "debug:damage_tracking" and type(data["set"]) is bool)
             require(type(data["int"]) is int and data["int"] in (0, 1, 2))
@@ -507,7 +544,7 @@ def main(action):
     elif action == ["write"]:
         state_io(sys.stdin.buffer.read(STATE_LIMIT+1))
     elif action[:1] in (["redraw-read"], ["redraw-switch"]):
-        result = redraw(action, subprocess.run)
+        result = redraw(action, run_redraw)
         sys.stdout.buffer.write(encode(result, 256))
         if result["status"] != "ok":
             sys.exit(1)
